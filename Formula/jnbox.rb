@@ -1,29 +1,29 @@
 class Jnbox < Formula
-  desc "jnbox CLI for the Jinnangxia automation platform"
+  desc "AI Agent workflow configuration and validation with jnbox"
   homepage "https://liangyouyiji.com/help/jnbox-install"
-  version "5.3.0"
+  version "7.0.5"
 
   on_macos do
     on_arm do
-      url "https://github.com/liangyouyiji-dev/jnbox/releases/download/v5.3.0/jnbox_5.3.0_darwin_arm64.tar.gz"
-      sha256 "d65dda95fec2ce6a53f2eb7988bfe6a29bcc952a77ce6babfc2f9d9b5ec4ee59"
+      url "https://github.com/liangyouyiji-dev/jnbox/releases/download/v7.0.5/jnbox_7.0.5_darwin_arm64.tar.gz"
+      sha256 "3b57aca319c3399de994cf3e1386942e39b7ac702ab713223526da135c467682"
     end
 
     on_intel do
-      url "https://github.com/liangyouyiji-dev/jnbox/releases/download/v5.3.0/jnbox_5.3.0_darwin_amd64.tar.gz"
-      sha256 "b4f8b5d6215a4ce238c0566b5e3e2bf435454e1f2b48ca09e6062451b6e00aeb"
+      url "https://github.com/liangyouyiji-dev/jnbox/releases/download/v7.0.5/jnbox_7.0.5_darwin_amd64.tar.gz"
+      sha256 "22d226d5d52c2c15b5d50c2940877c9325f925c5fddefc76c68e6d8f08bc6b9c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/liangyouyiji-dev/jnbox/releases/download/v5.3.0/jnbox_5.3.0_linux_arm64.tar.gz"
-      sha256 "aefc8180fbaa22e6752b1858137d29ec7a4a0bdd54abe26108819cf1445c9d02"
+      url "https://github.com/liangyouyiji-dev/jnbox/releases/download/v7.0.5/jnbox_7.0.5_linux_arm64.tar.gz"
+      sha256 "68da6b90659b809b9d2995c1a04e5708c3c127a3702fd78d87c2c57450b863bd"
     end
 
     on_intel do
-      url "https://github.com/liangyouyiji-dev/jnbox/releases/download/v5.3.0/jnbox_5.3.0_linux_amd64.tar.gz"
-      sha256 "4d7608c5bfeba8dc3e1ef61a7b0585e5b22d5726b39bcf6f5243351118a26f6c"
+      url "https://github.com/liangyouyiji-dev/jnbox/releases/download/v7.0.5/jnbox_7.0.5_linux_amd64.tar.gz"
+      sha256 "34fa7c8325cfb511afecd2ac3859b2d561b7d31f11b089f3362baede1509baa1"
     end
   end
 
